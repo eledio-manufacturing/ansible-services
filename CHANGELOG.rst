@@ -5,7 +5,9 @@ eledio.services Change Log
 Unreleased
 ----------
 
-No changes yet.
+Changes
+-------
+- label_printer: ``label_printer_version`` selects the ``printer-tsc`` git branch, tag or commit to deploy (default ``main``, unchanged behaviour).
 
 
 v1.1.8

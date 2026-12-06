@@ -21,7 +21,7 @@
   ansible.builtin.git:
     repo: "https://github.com/eledio-manufacturing/printer-tsc.git"
     dest: "{{ label_printer_install_dir }}"
-    version: main
+    version: "{{ label_printer_version }}"
     force: true
   notify: Restart printer
 
